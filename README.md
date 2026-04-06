@@ -19,7 +19,7 @@ Built with a FastAPI backend and a clean web interface, this tool intelligently 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/DedInc/gamma-ai-watermark-remover.git
+   git clone https://github.com/YOUR_USERNAME/gamma-ai-watermark-remover.git
    cd gamma-ai-watermark-remover
    ```
 
